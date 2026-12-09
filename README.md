@@ -24,8 +24,8 @@ Validate the HTML code.
 
 ## Step 7:
 Publish the website in the given URL.
-
-# PROGRAM:
 # OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/e7197edb-eaab-487d-b91d-c9058fdfe6bd" />
+
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
